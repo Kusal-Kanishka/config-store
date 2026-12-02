@@ -3,7 +3,7 @@ spring:
     driver-class-name: com.mysql.cj.jdbc.Driver
     url: jdbc:mysql://localhost:3306/auradocs_auradot?createDatabaseIfNotExist=true&allowPublicKeyRetrieval=true&useSSL=false
     username: root
-    password: 1234
+    password: MInuka@123
     # password: 1234
   jpa:
     hibernate:
@@ -26,11 +26,10 @@ spring:
             class: javax.net.ssl.SSLSocketFactory
             fallback: false
 
-
 sms-service:
   base-url: "https://richcommunication.dialog.lk/client-area/index.php/cbs/sms/send"
   token: "c5ca6680cf7dcf1"
-  
+
 eureka:
   client:
     register-with-eureka: true
